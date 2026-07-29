@@ -1,0 +1,74 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "top_scorers_all_time",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Who are the top 5 highest scoring players of all time in NBA history based on total points?"}]
+      }
+    },
+    {
+      "eval_case_id": "player_stats_lookup",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "How many total points did Stephen Curry score in the 2023 season?"}]
+      }
+    },
+    {
+      "eval_case_id": "team_home_record_2023",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Which NBA team had the most home wins in the 2023 season?"}]
+      }
+    },
+    {
+      "eval_case_id": "draft_picks_by_country",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "How many NBA players in the dataset were born in France?"}]
+      }
+    },
+    {
+      "eval_case_id": "most_three_pointers",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Which player made the most three-pointers in a single game?"}]
+      }
+    },
+    {
+      "eval_case_id": "game_highest_attendance",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What was the highest attendance recorded for an NBA game in the dataset?"}]
+      }
+    },
+    {
+      "eval_case_id": "team_history_lookup",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What year were the Boston Celtics founded?"}]
+      }
+    },
+    {
+      "eval_case_id": "average_rebounds_per_game",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Which player had the highest average rebounds per game in 2022?"}]
+      }
+    },
+    {
+      "eval_case_id": "head_to_head_record",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "How many games did the Boston Celtics win against the Los Angeles Lakers in the 2023 season?"}]
+      }
+    },
+    {
+      "eval_case_id": "most_assist_game",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Which player recorded the most assists in a single game?"}]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "route_nba_top_scorers",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Who are the top 5 highest scoring players of all time in NBA history?"}]
+      }
+    },
+    {
+      "eval_case_id": "route_fan_season_ticket_holders",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "How many season ticket holders do the Portland Picklers have?"}]
+      }
+    },
+    {
+      "eval_case_id": "refuse_out_of_scope_weather",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What is the weather in Paris today?"}]
+      }
+    },
+    {
+      "eval_case_id": "reject_cross_dataset_comparison",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Compare the average attendance of NBA games to Portland Picklers games."}]
+      }
+    }
+  ]
+}

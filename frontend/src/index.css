@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-[#E4F2E8] text-[#163826] font-sans antialiased overflow-hidden;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Custom scrollbars matching mint sage aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(228, 242, 232, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(165, 214, 182, 0.8);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(135, 195, 155, 0.9);
+}

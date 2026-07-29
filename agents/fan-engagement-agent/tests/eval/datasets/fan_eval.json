@@ -1,0 +1,39 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "season_ticket_holder_count",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "How many season ticket holders do the Portland Picklers have?"}]
+      }
+    },
+    {
+      "eval_case_id": "average_ticket_price",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What is the average ticket price for Portland Picklers games?"}]
+      }
+    },
+    {
+      "eval_case_id": "weekend_game_attendance",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What percentage of ticket sales are for weekend games?"}]
+      }
+    },
+    {
+      "eval_case_id": "food_satisfaction_rating",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What is the average food satisfaction score across all fans?"}]
+      }
+    },
+    {
+      "eval_case_id": "top_spending_fans",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Who are the top 5 fans based on total spending over the last 2 seasons?"}]
+      }
+    }
+  ]
+}
